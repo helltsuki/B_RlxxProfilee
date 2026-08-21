@@ -1,0 +1,165 @@
+@media (max-width: 991px) {
+
+    .hero-section {
+
+        text-align: center;
+    }
+
+
+    .hero-description {
+
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .hero-buttons {
+
+        justify-content: center;
+    }
+
+
+    .profile-container {
+
+        margin-top: 70px;
+    }
+
+
+    .nav-link {
+
+        margin-left: 0;
+
+        padding: 12px 0 !important;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .boot-container {
+
+        padding: 20px;
+    }
+
+
+    .boot-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+
+    .terminal {
+
+        font-size: 0.65rem;
+    }
+
+
+    .status {
+
+        padding-left: 5px;
+    }
+
+
+    .profile-container {
+
+        width: 260px;
+
+        height: 260px;
+    }
+
+
+    .section {
+
+        padding: 80px 0;
+    }
+
+
+    .contact-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    footer .container {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        text-align: center;
+    }
+
+
+    .radar {
+
+        transform: scale(0.6);
+    }
+
+
+    .data-stream {
+
+        font-size: 0.5rem;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .boot-container {
+
+        width: 94%;
+
+        padding: 15px;
+    }
+
+
+    .boot-logo {
+
+        font-size: 1.1rem;
+    }
+
+
+    .boot-version {
+
+        font-size: 0.55rem;
+    }
+
+
+    .terminal {
+
+        font-size: 0.55rem;
+    }
+
+
+    .hero-title {
+
+        font-size: 3rem;
+    }
+
+
+    .hero-subtitle {
+
+        font-size: 0.8rem;
+    }
+
+
+    .profile-container {
+
+        width: 220px;
+
+        height: 220px;
+    }
+
+
+    .cyber-button {
+
+        width: 100%;
+
+        text-align: center;
+    }
+}

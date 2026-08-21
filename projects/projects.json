@@ -1,0 +1,33 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "name": "B_Rlxx.exe",
+            "category": "Portfolio",
+            "description": "Portfólio pessoal futurista e cyberpunk.",
+            "technologies": [
+                "HTML5",
+                "CSS3",
+                "JavaScript",
+                "Bootstrap"
+            ],
+            "status": "completed"
+        },
+        {
+            "id": 2,
+            "name": "PROJECT_02",
+            "category": "Future Project",
+            "description": "Espaço reservado para um novo projeto.",
+            "technologies": [],
+            "status": "waiting"
+        },
+        {
+            "id": 3,
+            "name": "PROJECT_03",
+            "category": "Future Project",
+            "description": "Espaço reservado para um novo projeto.",
+            "technologies": [],
+            "status": "waiting"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+.decode-glitch {
+
+    animation:
+        decodeGlitch 0.08s infinite;
+}
+
+
+@keyframes decodeGlitch {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(2px);
+    }
+
+    50% {
+        transform: translateX(-2px);
+    }
+
+    75% {
+        transform: translateX(1px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+.boot-logo {
+
+    animation:
+        bootLogo 2s ease-in-out infinite alternate;
+}
+
+
+@keyframes bootLogo {
+
+    from {
+
+        text-shadow:
+            0 0 10px var(--purple),
+            0 0 20px
+            rgba(168,85,247,0.3);
+    }
+
+    to {
+
+        text-shadow:
+            0 0 15px var(--purple),
+            0 0 40px
+            rgba(168,85,247,0.6),
+            0 0 70px
+            rgba(33,150,243,0.2);
+    }
+}
+
+
+.reveal {
+
+    opacity: 0;
+
+    transform:
+        translateY(30px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+
+.reveal.show {
+
+    opacity: 1;
+
+    transform:
+        translateY(0);
+}
